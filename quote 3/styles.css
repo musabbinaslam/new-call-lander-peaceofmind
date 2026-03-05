@@ -1,0 +1,263 @@
+/* ACA Lander Styles - Clean & High Converting */
+
+:root {
+    --blue-600: #2563eb;
+    --blue-700: #1d4ed8;
+    --red-500: #ef4444;
+    --red-600: #dc2626;
+    --green-500: #22c55e;
+    --gray-100: #f3f4f6;
+    --gray-200: #e5e7eb;
+    --gray-800: #1f2937;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: var(--gray-100);
+    color: var(--gray-800);
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Red Alert Bar Top */
+.top-alert {
+    background: var(--red-500);
+    color: var(--white);
+    text-align: center;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.main-content {
+    padding: 40px 0;
+    background: var(--white);
+    border-bottom: 1px solid var(--gray-200);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.main-headline {
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    line-height: 1.3;
+    margin-bottom: 30px;
+}
+
+.highlight-blue {
+    color: var(--blue-600);
+}
+
+/* Health Benefit Card Graphic */
+.card-graphic {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.benefits-card {
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 1.586;
+    background: linear-gradient(135deg, #059669, #10b981);
+    border-radius: 12px;
+    padding: 24px;
+    color: white;
+    box-shadow: 0 10px 25px rgba(16, 185, 129, 0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.benefits-card::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(to bottom right, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0));
+    transform: rotate(30deg);
+    pointer-events: none;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chip {
+    width: 40px;
+    height: 30px;
+    background: #fbbf24;
+    border-radius: 6px;
+    border: 1px solid #f59e0b;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.card-number {
+    font-family: monospace;
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.card-name {
+    font-size: 11px;
+    letter-spacing: 1px;
+    opacity: 0.9;
+}
+
+/* Main CTA Button */
+.cta-pulse-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--blue-600);
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 20px;
+    padding: 18px 24px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+    margin-bottom: 40px;
+    position: relative;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cta-pulse-btn:active {
+    transform: scale(0.98);
+}
+
+.pulse-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+    border: 2px solid var(--blue-600);
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    z-index: -1;
+}
+
+@keyframes pulse {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(1.15);
+        opacity: 0;
+    }
+}
+
+/* Steps Section */
+.steps-section {
+    text-align: left;
+}
+
+.steps-section h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.step {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.step-num {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--blue-600);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.step p {
+    font-size: 16px;
+    font-weight: 500;
+    padding-top: 4px;
+}
+
+/* Footer */
+.footer {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    color: var(--blue-600);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.tcpa-text {
+    font-size: 11px;
+    color: #6b7280;
+    margin-bottom: 16px;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer p {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+@media (min-width: 768px) {
+    .main-headline {
+        font-size: 36px;
+    }
+
+    .cta-pulse-btn {
+        font-size: 24px;
+        padding: 22px 30px;
+    }
+}
