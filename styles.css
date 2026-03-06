@@ -130,28 +130,75 @@ button {
   height: 90px;
 }
 
-.header-phone {
+.header-agent-btn {
   display: flex;
   align-items: center;
-  gap: 8px;
-  background: linear-gradient(135deg, var(--orange-500), var(--orange-600));
-  color: var(--white);
-  padding: 10px 20px;
+  gap: 10px;
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  color: var(--navy-900);
+  padding: 6px 16px 6px 6px;
   border-radius: 50px;
-  font-weight: 700;
-  font-size: 15px;
   transition: all .25s ease;
-  box-shadow: 0 2px 12px var(--orange-glow);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  text-decoration: none;
 }
 
-.header-phone:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 4px 20px var(--orange-glow);
-  background: linear-gradient(135deg, var(--orange-400), var(--orange-500));
+.header-agent-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  border-color: #22c55e;
 }
 
-.header-phone svg {
+.agent-avatar-wrap {
+  position: relative;
+  width: 44px;
+  height: 44px;
   flex-shrink: 0;
+}
+
+.agent-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--white);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.agent-live-pulse {
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  width: 12px;
+  height: 12px;
+  background-color: #22c55e;
+  border: 2px solid var(--white);
+  border-radius: 50%;
+  animation: pulse-ring 2s ease-out infinite;
+}
+
+.agent-text-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.agent-status-text {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #22c55e;
+  line-height: 1;
+  margin-bottom: 2px;
+  letter-spacing: 0.5px;
+}
+
+.agent-number-text {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--navy-900);
+  line-height: 1;
+  letter-spacing: -0.3px;
 }
 
 .phone-pulse {
@@ -1148,9 +1195,9 @@ button {
   color: rgba(255, 255, 255, .3);
 }
 
-/* ===== STICKY MOBILE CALL BAR ===== */
+/* ===== STICKY CALL BAR (ALL DEVICES) ===== */
 .mobile-call-bar {
-  display: none;
+  display: block;
   position: fixed;
   bottom: 0;
   left: 0;
@@ -1285,6 +1332,11 @@ button {
   gap: 10px;
 }
 
+.footer {
+  padding-bottom: 80px;
+  /* Space for the sticky bar */
+}
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1024px) {
   .hero .container {
@@ -1335,13 +1387,22 @@ button {
     height: 70px;
   }
 
-  .header-phone {
-    padding: 10px 16px;
-    font-size: 13px;
+  .header-agent-btn {
+    padding: 4px 12px 4px 4px;
+    gap: 8px;
   }
 
-  .header-phone .phone-text {
-    display: none;
+  .agent-avatar-wrap {
+    width: 36px;
+    height: 36px;
+  }
+
+  .agent-status-text {
+    font-size: 9px;
+  }
+
+  .agent-number-text {
+    font-size: 13px;
   }
 
   .hero {
@@ -1468,15 +1529,10 @@ button {
     align-items: center;
     text-align: center;
   }
+}
 
-  /* Show sticky bottom call bar on mobile */
-  .mobile-call-bar {
-    display: block;
-  }
-
-  .footer {
-    padding-bottom: 80px;
-  }
+.footer {
+  padding-bottom: 80px;
 }
 
 @media (max-width: 480px) {

@@ -1,4 +1,4 @@
-// ===== AnchorLine Insurance — Call Lander JS =====
+// ===== Peace of Mind Insurance — Call Lander JS =====
 (function () {
   'use strict';
 
@@ -75,13 +75,10 @@
     }
     sessionStorage.setItem('lastTelClick', now);
 
-    // Fire Meta Pixel event safely (single time)
-    if (typeof fbq === 'function') {
-      fbq('track', 'Contact');
-    }
+
 
     // Layer 4: Explicit Manual Navigation
-    // Convert #tel:+19412496799 to tel:+19412496799
+    // Convert #tel:+18445091907 to tel:+18445091907
     const telNumber = link.getAttribute('href').replace('#', '');
 
     // Wait 150ms to ensure the network request fires before leaving page
