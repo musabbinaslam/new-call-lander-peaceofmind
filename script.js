@@ -74,6 +74,11 @@
       return;
     }
     sessionStorage.setItem('lastTelClick', now);
+    
+    // Manual Tracking Trigger
+    if (window.fbq) {
+      fbq('track', 'Contact');
+    }
 
 
 

@@ -1541,10 +1541,10 @@ button {
   }
 
   .logo-img {
-    height: 157px;
-    max-width: 207px;
-    margin-left: -22px;
-    margin-top: 25px;
+    height: 60px;
+    max-width: 180px;
+    margin-left: -10px;
+    margin-top: 0;
   }
 
   .footer-logo .logo-img {
